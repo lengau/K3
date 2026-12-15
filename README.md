@@ -1,5 +1,7 @@
 # K3
 
+> **Warning:** This work (kernel patches, driver adaptations, Mesa fixes, packaging, and documentation) is largely AI-generated with minimal human oversight. Use at your own risk.
+
 Tracker and documentation for improving Ubuntu Linux support on the SpacemiT K3 (Framework Laptop 13 / FML13V05).
 
 ## Installation

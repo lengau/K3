@@ -11,7 +11,7 @@ Tracker and documentation for improving Ubuntu Linux support on the SpacemiT K3 
 ```bash
 sudo add-apt-repository ppa:lengau/k3-devel
 sudo apt update
-sudo apt install linux-k3-lengau linux-firmware-bxm-4-64-mc1 k3x-vpu-firmware mesa-vulkan-drivers qcom-va-driver
+sudo apt install linux-k3-lengau linux-firmware-bxm-4-64-mc1 k3x-vpu-firmware mesa-vulkan-drivers-k3-devel qcom-va-driver
 ```
 
 Reboot into the `linux-k3-lengau` kernel. Once booted, `vainfo --display drm` should report H.264, HEVC, and VP9 VA-API profiles via `powervr_drv_video.so` -> `qcom_drv_video.so`.
